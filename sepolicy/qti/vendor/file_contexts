@@ -120,6 +120,9 @@
 /dev/socket/cutback                u:object_r:vendor_cutback_socket:s0
 /mnt/vendor/persist/mdm(/.*)?      u:object_r:vendor_persist_mdm_file:s0
 
+# Ramdump
+/data/vendor/ss-ram-dumps(/.*)?    u:object_r:vendor_ramdump_vendor_data_file:s0
+
 # Sensors
 /vendor/bin/hw/motorola\.hardware\.sensorext-service    u:object_r:hal_sensors_default_exec:s0
 
