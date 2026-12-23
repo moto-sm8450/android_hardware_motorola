@@ -14,6 +14,7 @@ vendor.ril.                   u:object_r:vendor_radio_prop:s0
 
 # Motorola
 persist.vendor.boot.bootseq.history       u:object_r:vendor_mot_hw_prop:s0
+ro.boot.strongbox_support                 u:object_r:vendor_mot_hw_prop:s0
 ro.vendor.boot_seq                        u:object_r:vendor_mot_hw_prop:s0
 ro.vendor.bootreason                      u:object_r:vendor_mot_hw_prop:s0
 ro.vendor.esimid                          u:object_r:vendor_mot_hw_prop:s0
@@ -38,6 +39,7 @@ vendor.gf.                             u:object_r:vendor_mot_fingerprint_prop:s0
 vendor.goodix.                         u:object_r:vendor_mot_fingerprint_prop:s0
 vendor.hw.fingerprint.status           u:object_r:vendor_mot_fingerprint_prop:s0
 vendor.hw.fps.ident                    u:object_r:vendor_mot_fingerprint_prop:s0
+vendor.hw.fps.sn                       u:object_r:vendor_mot_fingerprint_prop:s0
 
 # Motorola touch
 ro.vendor.touch.fw_version         u:object_r:vendor_mot_touch_prop:s0
