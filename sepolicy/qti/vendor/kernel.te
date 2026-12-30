@@ -7,3 +7,6 @@ allow kernel {
 }:blk_file rw_file_perms;
 
 r_dir_file(kernel, fsg_file)
+
+# krfcommd, Bluetooth is handled in userspace
+dontaudit kernel self:capability net_bind_service;

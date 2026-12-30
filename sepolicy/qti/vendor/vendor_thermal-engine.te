@@ -5,3 +5,8 @@ r_dir_file(vendor_thermal-engine, vendor_sysfs_graphics)
 r_dir_file(vendor_thermal-engine, vendor_sysfs_hwmon)
 r_dir_file(vendor_thermal-engine, vendor_sysfs_usb_supply)
 allow vendor_thermal-engine proc_pid_max:file r_file_perms;
+
+# Looks for processes by name
+dontaudit vendor_thermal-engine domain:dir search;
+dontaudit vendor_thermal-engine domain:file r_file_perms;
+dontaudit vendor_thermal-engine self:capability sys_ptrace;
