@@ -7,3 +7,9 @@ ro.camera.res.fmq.size            u:object_r:exported_camera_prop:s0
 
 # Motorola
 ro.mot.build.customerid    u:object_r:build_prop:s0 exact string
+
+# WiFi
+persist.wifi.context_orientation        u:object_r:moto_wifi_ant_sw_prop:s0
+persist.wifi.force_5g_antenna_switch    u:object_r:moto_wifi_ant_sw_prop:s0
+persist.wifi.game_mode_flag             u:object_r:moto_wifi_ant_sw_prop:s0
+persist.wifi.video_mode_flag            u:object_r:moto_wifi_ant_sw_prop:s0
